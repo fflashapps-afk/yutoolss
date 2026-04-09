@@ -1,0 +1,5 @@
+{
+  "name": "YUTOOLSS",
+  "description": "The ultimate collection of 50+ free online tools for YouTube, creators, developers, and everyday digital tasks. Fast, secure, and privacy-focused.",
+  "requestFramePermissions": ["camera"]
+}
